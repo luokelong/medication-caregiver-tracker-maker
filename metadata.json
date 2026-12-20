@@ -1,0 +1,8 @@
+{
+  "name": "Medication & Caregiver Tracker Maker",
+  "description": "Customize medications, dosing slots, visits, contacts & themes on a single-page weekly vector PDF printable for multi-generational home care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
